@@ -1,0 +1,15 @@
+C:\Users\dell\source\repos\Bussiness\bin\Debug\net8.0\Bussiness.deps.json
+C:\Users\dell\source\repos\Bussiness\bin\Debug\net8.0\Bussiness.dll
+C:\Users\dell\source\repos\Bussiness\bin\Debug\net8.0\Bussiness.pdb
+C:\Users\dell\source\repos\Bussiness\bin\Debug\net8.0\DataAccess.dll
+C:\Users\dell\source\repos\Bussiness\bin\Debug\net8.0\DataAccess.pdb
+C:\Users\dell\source\repos\Bussiness\obj\Debug\net8.0\Bussiness.csproj.AssemblyReference.cache
+C:\Users\dell\source\repos\Bussiness\obj\Debug\net8.0\Bussiness.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dell\source\repos\Bussiness\obj\Debug\net8.0\Bussiness.AssemblyInfoInputs.cache
+C:\Users\dell\source\repos\Bussiness\obj\Debug\net8.0\Bussiness.AssemblyInfo.cs
+C:\Users\dell\source\repos\Bussiness\obj\Debug\net8.0\Bussiness.csproj.CoreCompileInputs.cache
+C:\Users\dell\source\repos\Bussiness\obj\Debug\net8.0\Bussiness.csproj.Up2Date
+C:\Users\dell\source\repos\Bussiness\obj\Debug\net8.0\Bussiness.dll
+C:\Users\dell\source\repos\Bussiness\obj\Debug\net8.0\refint\Bussiness.dll
+C:\Users\dell\source\repos\Bussiness\obj\Debug\net8.0\Bussiness.pdb
+C:\Users\dell\source\repos\Bussiness\obj\Debug\net8.0\ref\Bussiness.dll
